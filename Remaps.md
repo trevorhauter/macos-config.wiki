@@ -5,7 +5,7 @@
 * All Applications
 * Add shortcut
     * Copy ^C
-    * Undo ^Z
+    * Undo Typing ^Z
     * Cut ^X 
     * Paste ^V
     * Select All ^A
