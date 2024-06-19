@@ -1,4 +1,5 @@
 Welcome to the macos-config wiki!
 
 # Table of contents...
-- [MacOS Hot keys](Helpful-hotkeys)
+- [MacOS hot keys](Helpful-hotkeys)
+- [Firefox hot keys](Firefox-Hotkeys)
