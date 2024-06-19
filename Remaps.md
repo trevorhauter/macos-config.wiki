@@ -1,7 +1,12 @@
-# Swap command and control
-* Go to settings 
-* keyboard 
-* keyboard shortcuts 
-* modifier keys 
-* select the keyboard you want to change 
-* swap control/command. You're welcome
+# Fix common shortcuts
+* Go System Preference 
+* Keyboard 
+* keyboard shortcuts and set Application Keyboard Shortcuts 
+* All Applications
+* Add shortcut
+    * Copy ^C
+    * Undo ^Z
+    * Redo ^⇧Z
+    * Cut ^X 
+    * Paste ^V
+    * Select All ^A
