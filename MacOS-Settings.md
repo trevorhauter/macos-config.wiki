@@ -1,4 +1,4 @@
 Welcome to the macos-config wiki!
 
-If you're having trouble with multiple monitors, check this out...
-[How to set tab for zsh autocompletion?](https://stackoverflow.com/questions/59094821/how-to-set-tab-for-zsh-autocompletion)
+For switching between spaces on mouse and keyboard...
+https://apple.stackexchange.com/questions/310721/swipe-between-full-screen-apps-by-a-non-apple-mouse
