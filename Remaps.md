@@ -6,7 +6,6 @@
 * Add shortcut
     * Copy ^C
     * Undo ^Z
-    * Redo ^⇧Z
     * Cut ^X 
     * Paste ^V
     * Select All ^A
