@@ -1,5 +1,3 @@
-# Welcome to the macos-config wiki!
-
 ### For switching between spaces
 * With trackpad, 3 finger swipe up, left, right
 * With keyboard, ctrl + up, left, right [1]
