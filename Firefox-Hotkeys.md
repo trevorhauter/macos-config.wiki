@@ -1,2 +1,2 @@
-- Focus search bar
-    - cmd + k
+### Focus search bar
+* cmd + k
