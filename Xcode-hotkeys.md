@@ -1,1 +1,2 @@
-I gave up.
+# Open preview
+* command + option + enter
