@@ -1,3 +1,4 @@
+# Deprecated. I gave in.
 # Fix common shortcuts [1]
 * Go System Preference 
 * Keyboard 
