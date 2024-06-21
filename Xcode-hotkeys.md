@@ -1,2 +1,6 @@
 # Open preview
 * command + option + enter
+
+# Tips...
+* If you add a new folder to your project and swift in errors, try this...
+    * Close and restart xcode that's it!
