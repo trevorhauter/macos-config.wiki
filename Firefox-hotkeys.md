@@ -1,4 +1,4 @@
 ### Focus search bar
-* cmd + k
+* cmd + l
 ### Go to next tab
 * cmd + option + right arrow
