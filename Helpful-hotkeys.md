@@ -1,9 +1,7 @@
 ### For switching between spaces/desktops
 * With trackpad, 3 finger swipe up, left, right
 * With keyboard, ctrl + up, left, right [1]
-
-### Switching to a specific space (see [[Configuring desktop switching]])
-* option + desktop # you want to switch to
+* option + desktop # you want to switch to (See [[Configuring desktop switching]] in order for this to work)
 
 ### Reorder focused tab
 * ctrl-shift pgup/pgdn
