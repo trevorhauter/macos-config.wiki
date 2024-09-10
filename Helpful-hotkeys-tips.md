@@ -8,4 +8,8 @@
 * `cmd + t` - Create new tab
 * `cmd + w` - Close current tab
 
+### Random
+* `put cursor on corner of window, hold option and double click` - Maximize window without making it full screen [2]
+
 1. https://apple.stackexchange.com/questions/310721/swipe-between-full-screen-apps-by-a-non-apple-mouse
+2. https://apple.stackexchange.com/questions/401036/macos-is-there-a-way-to-maximize-a-window-but-does-not-go-full-screen
